@@ -1,7 +1,17 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v2.5.10
 - name: andrewrothstein.go
-  version: v2.5.0
+  src: https://github.com/andrewrothstein/ansible-go.git
+  scm: git
+  version: a5d721d52c6670335109a10292b5fe9cc6425f7f
+# v3.3.0
 - name: andrewrothstein.git
-  version: v3.2.12
+  src: https://github.com/andrewrothstein/ansible-git.git
+  scm: git
+  version: e51f54ef3cb492d97f26931092b2561afcd345f6
+# 2.2.0
 - name: andrewrothstein.gcc_toolbox
-  version: 2.1.1
+  src: https://github.com/andrewrothstein/ansible-gcc_toolbox.git
+  scm: git
+  version: f60492dd02f6ff9b408390eace3c01ee6343ec0a
